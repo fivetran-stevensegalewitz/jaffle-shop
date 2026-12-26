@@ -1,3 +1,6 @@
+-- I'm making changes
+-- a merge conflict in dbt Studio
+
 with
 
 source as (
